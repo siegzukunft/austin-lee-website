@@ -46,6 +46,16 @@ git push -u origin main
 
 Replace `YOUR_USERNAME` with your GitHub username.
 
+**If GitHub already shows "no files" or the wrong content:** you may have pushed from the wrong folder. Run these from **inside** the project (not your home folder):
+
+```bash
+cd /Users/austin/austin-lee-website
+git remote set-url origin https://github.com/YOUR_USERNAME/austin-lee-website.git
+git push -u origin main
+```
+
+If the repo on GitHub already has a different (empty) history, use: `git push -u origin main --force` to replace it with this project’s commits. (Only do this if the GitHub repo is meant to be this website and has no important content.)
+
 ## Deploy on Vercel
 
 1. Push this repo to GitHub (see above).
@@ -59,7 +69,3 @@ Replace `YOUR_USERNAME` with your GitHub username.
 - React 18
 - Vite 5
 - No UI framework — custom CSS with a dark, editorial theme (DM Serif Display + Source Sans 3).
-# austin-lee-website
-# austin-lee-website
-# austin-lee-website
-# austin-lee-website
