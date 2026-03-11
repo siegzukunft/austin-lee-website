@@ -1,0 +1,26 @@
+.contact-section {
+  padding-bottom: 5rem;
+}
+
+.contact-links {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.contact-link {
+  font-weight: 600;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.contact-link:hover {
+  color: var(--color-accent-light);
+  text-decoration: none;
+}
+
+.contact-note {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
